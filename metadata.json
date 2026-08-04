@@ -1,0 +1,6 @@
+{
+  "name": "CP Master",
+  "description": "A dedicated competitive programming coach focused on breaking down Codeforces problems, analyzing time complexities, optimizing algorithms, and providing strategic hints without spoiling the code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
